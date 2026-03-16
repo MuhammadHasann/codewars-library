@@ -1,4 +1,4 @@
-export function mergeStrings(a: string, b: string): string {
+export const mergeStrings = (a: string, b: string): string => {
   const max = Math.min(a.length, b.length);
 
   for (let i = max; i > 0; i--) {
@@ -8,4 +8,4 @@ export function mergeStrings(a: string, b: string): string {
   }
 
   return a + b;
-}
+};
