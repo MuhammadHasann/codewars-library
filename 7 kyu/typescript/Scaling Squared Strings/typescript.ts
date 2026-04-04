@@ -1,6 +1,6 @@
 const text: string = "abcd\nefgh\nijkl\nmnop";
 
-const scale = (a: string, double: number, loop: number) => {
+export const scale = (a: string, double: number, loop: number) => {
   if (!a) return "";
 
   const rows = a.split("\n");
@@ -19,7 +19,7 @@ const scale = (a: string, double: number, loop: number) => {
 };
 
 // another ways
-// const scale = (a: string, double: number, loop: number) => {
+// export const scale = (a: string, double: number, loop: number) => {
 //   return a
 //     .split("\n")
 //     .flatMap(row => {
